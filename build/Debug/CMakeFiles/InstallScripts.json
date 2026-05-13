@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Odev_3/Odev_3/build/Debug/cmake_install.cmake",
+		"D:/Odev_3/Odev_3/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

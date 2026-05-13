@@ -1,0 +1,6 @@
+D:/Odev_3/Odev_3/build/Debug/CMakeFiles/Odev_3.dir
+D:/Odev_3/Odev_3/build/Debug/CMakeFiles/edit_cache.dir
+D:/Odev_3/Odev_3/build/Debug/CMakeFiles/rebuild_cache.dir
+D:/Odev_3/Odev_3/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+D:/Odev_3/Odev_3/build/Debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+D:/Odev_3/Odev_3/build/Debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
